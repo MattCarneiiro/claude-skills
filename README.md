@@ -9,6 +9,7 @@ Each skill is a folder with a `SKILL.md` (instructions + metadata) and optional 
 | Skill | What it does |
 |---|---|
 | [quality-software](skills/quality-software/SKILL.md) | Measures test coverage, finds the riskiest untested code (weighted by git churn), writes the missing tests — in parallel across modules — and delivers a before/after quality report with lint, review and a minimal security triage. Stack-agnostic: JS/TS, Python, Go, Java/Kotlin, C#, Rust, Ruby, PHP. |
+| [feature-brief](skills/feature-brief/SKILL.md) | Run `/feature-brief` to define a feature through a short conversation before building it: it finds the gaps, asks one specific, **neutral** question at a time (usually three at most; structural calls such as where code runs or where data lives are always yours, never pre-decided), records every decision with its source, then hands Claude a structured implementation spec and builds exactly that — stopping to ask if a new decision comes up. |
 
 ## Third-party skills
 
@@ -55,6 +56,7 @@ skills/                  # the skills (English)
     SKILL.md
     references/
     scripts/
+  feature-brief/
 translations/pt-BR/      # Brazilian Portuguese versions
 third-party/             # skills by other authors: pinned references, no copied code
   skills.json
