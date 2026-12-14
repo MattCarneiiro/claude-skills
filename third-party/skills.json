@@ -1,0 +1,15 @@
+{
+  "$comment": "Third-party skills, pinned by exact repository, path and commit. Install with: python scripts/install_third_party.py",
+  "skills": [
+    {
+      "name": "ui-ux-pro-max",
+      "author": "Next Level Builder",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "path": ".claude/skills/ui-ux-pro-max",
+      "commit": "5b829a25718a9156c809403bc09d259ca87e89b7",
+      "license": "MIT",
+      "pinned_on": "2026-12-14",
+      "why": "Won my AI design showdown against 7 other design skills."
+    }
+  ]
+}
